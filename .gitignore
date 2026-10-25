@@ -1,0 +1,46 @@
+# ==============================================================================
+# Git Ignore - BYW Secure / SV3
+# ==============================================================================
+
+# Credenciales y configuraciones locales sensibles
+config/account.php
+
+# Almacenamiento y sesiones en tiempo de ejecución
+storage/admin_settings.json
+storage/plugin_cookies.json
+storage/cookie.txt
+storage/tg_log.txt
+storage/legacy_jobs.json
+
+storage/cache/*
+!storage/cache/.gitkeep
+
+storage/jobs/*
+!storage/jobs/.gitkeep
+
+storage/logs/*
+!storage/logs/.gitkeep
+
+storage/sessions/*
+!storage/sessions/.gitkeep
+
+storage/files/*
+!storage/files/.gitkeep
+
+# Exclusión selectiva de plugins (solo se incluyen los 3 requeridos y sus dependencias)
+plugins/*
+!plugins/youtube_com.php
+!plugins/youtu_be.php
+!plugins/mediafire_com.php
+!plugins/real-debrid_com.php
+!plugins/README.md
+!plugins/.htaccess
+
+# Respaldos y archivos de agentes/entorno
+htaccess_
+.agents
+.codex
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
